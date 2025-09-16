@@ -18,4 +18,4 @@
 * Fossils
 
 ### Misc
-* General Tweaks
+* [General Tweaks](https://github.com/Armokthespideroverlord/Project-Redemption/wiki/General-Tweaks)
