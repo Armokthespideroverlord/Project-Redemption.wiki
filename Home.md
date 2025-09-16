@@ -12,6 +12,7 @@
 * Armor
 * Weapons
 * Tools
+* Materials
 * Objects
 * Codices
 * Fossils
