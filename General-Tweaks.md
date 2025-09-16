@@ -18,3 +18,6 @@ Project Redemption includes a variety of small tweaks to the game's content, non
 ### Fire tweaks
 * Ember rain's resulting flames no longer burn or damage blocks.
 * Molotovs can now burn and damage blocks.
+
+### Additional Mech Colors
+* Both Protectorate Blue and Gold are added to the available mech colors.
