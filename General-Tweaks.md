@@ -2,7 +2,7 @@ Project Redemption includes a variety of small tweaks to the game's content, non
 
 ### Scorched planet additions
 * The unused space junk weather event can now occur on Scorched planets.
-* Bobots can now spawn 
+* Bobots can now spawn on Scorched planets.
 
 ### Cinematic tweaks
 * The titlecard section of the intro mission's latter cinematic now includes the unused jingle intended for it.
