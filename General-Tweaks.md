@@ -6,7 +6,7 @@ Project Redemption includes a variety of small tweaks to the game's content, non
 
 ### Cinematic tweaks
 * The titlecard section of the intro mission's latter cinematic now includes the unused jingle intended for it.
-* The finale cinematic uses the Novakid's racial color instead of the previous red (presumably Avian) color.
+* The finale cinematic uses the Novakid's racial color instead of the previous red (apparently Avian) color.
 
 ### Ruin tweaks
 * The Ruin mission is now tier 7.
