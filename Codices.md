@@ -12,7 +12,7 @@ Project Redemption introduces multiple new codex entries that can be found throu
 ### <img width="27" height="24" alt="tab_avian" src="https://github.com/user-attachments/assets/38f5590e-de92-4e3a-8374-b63871d3c42d" /> Avian
 | Name | Found in |
 | ------------- | ------------- |
-| <img width="16" height="16" alt="avianmythos" src="https://github.com/user-attachments/assets/81cc2de6-ae5c-4d38-8402-9dc9c9685ec5" /> The Old Gods | Avian Grounded Village & Avian Airship |
+| <img width="16" height="16" alt="aviancover6" src="https://github.com/user-attachments/assets/1cbfad29-a9bc-414c-ab47-d153e04ec0c8" /> The Old Gods | Avian Grounded Village & Avian Airship |
 
 ### <img width="27" height="24" alt="tab_floran" src="https://github.com/user-attachments/assets/ae8d7093-cd0e-4e80-8169-45df0994db49" /> Floran
 | Name | Found in |
@@ -69,6 +69,49 @@ Certain addons to Project Redemption add their own bonus codices.
    | <img width="16" height="16" alt="guardiancover1" src="https://github.com/user-attachments/assets/34771a1b-7e7a-4fb1-aec5-801515715bcd" /> About The Terrene Guardians | Terrene Guardian microdungeons | [Maple32 + Project Redemption Joint Operation](https://steamcommunity.com/sharedfiles/filedetails/?id=3023394578) |
 </details>
 
+### Codex Tweaks
+* The various fan made codex entries within the Grand Pagoda Library mission have been assigned to their appropriate racial tabs.
+* Never Invite a Novakid to Tea has been disabled from generating in either Novakid villages or the Grand Pagoda Library mission.
+* Certain vanilla codices now provide clue points towards their respective racial clue hunt.
+<details> 
+  <summary> Click here to see which codices now provide clue points </summary>
+
+## <img width="27" height="24" alt="tab_floran" src="https://github.com/user-attachments/assets/ae8d7093-cd0e-4e80-8169-45df0994db49" /> Find Clues to Locate the Floran Artifact
+   | Name |
+   | ------------- |
+   | <img width="16" height="16" alt="florancover6" src="https://github.com/user-attachments/assets/a9db67a5-e721-4229-862d-393e3fa73b21" /> How To Get Meats |
+   | <img width="16" height="16" alt="florancover7" src="https://github.com/user-attachments/assets/66fe631d-5ffd-46fa-8c3e-4388ffaf4c62" /> A Departed Floran |
+   | <img width="16" height="16" alt="florancover5" src="https://github.com/user-attachments/assets/1521f805-21ee-49ac-886f-0f97a290ad1f" /> Good Floran Behavior |
+   | <img width="16" height="16" alt="florancover3" src="https://github.com/user-attachments/assets/b2f2802c-21ea-4666-98a2-73b7c2f73321" /> Florans in the Mist |
+## <img width="27" height="24" alt="tab_hylotl" src="https://github.com/user-attachments/assets/6436676d-e31a-4c2c-b3d8-ef8e7290ae06" /> Find Clues to Locate the Hylotl Artifact
+   | Name |
+   | ------------- |
+   | <img width="16" height="16" alt="hylotlcover3" src="https://github.com/user-attachments/assets/42d00c12-45e8-498b-a01e-189fbc70a648" /> The Pledge of the Scholar |
+   | <img width="16" height="16" alt="hylotlcover1" src="https://github.com/user-attachments/assets/1beb567a-653c-4abb-95f4-221c6353b861" /> The Fall of Our Peace |
+   | <img width="16" height="16" alt="hylotlcover5" src="https://github.com/user-attachments/assets/7ad28c51-f475-4933-b991-62ac5969d4d3" /> We Who Survive |
+   | <img width="16" height="16" alt="hylotlcover5" src="https://github.com/user-attachments/assets/7ad28c51-f475-4933-b991-62ac5969d4d3" /> A Treatise on the Floran |
+## <img width="27" height="24" alt="tab_avian" src="https://github.com/user-attachments/assets/38f5590e-de92-4e3a-8374-b63871d3c42d" /> Find Clues to Locate the Avian Artifact
+   | Name |
+   | ------------- |
+   | <img width="16" height="16" alt="aviancover5" src="https://github.com/user-attachments/assets/26b1af72-fc3d-439b-bf34-ffd4a8ce350b" /> Avoscript: Verse 1:1:1 |
+   | <img width="16" height="16" alt="aviancover1" src="https://github.com/user-attachments/assets/3074860f-a497-460c-8405-d0b1d4ba5813" /> The Eyes of Kluex |
+   | <img width="16" height="16" alt="aviancover1" src="https://github.com/user-attachments/assets/3074860f-a497-460c-8405-d0b1d4ba5813" /> A Pilgrimage to Avos |
+   | <img width="16" height="16" alt="aviancover7" src="https://github.com/user-attachments/assets/1be9da5a-cb84-4ca7-ada8-7e3fdcd5921f" /> Stargazer's Treasures |
+## <img width="27" height="24" alt="tab_apex" src="https://github.com/user-attachments/assets/036fcc26-73c8-4ab0-a905-a738db095b4f" /> Find Clues to Locate the Apex Artifact
+   | Name |
+   | ------------- |
+   | <img width="16" height="16" alt="apexcover5" src="https://github.com/user-attachments/assets/3557a53b-b552-467a-8b44-3147b8ebe9f0" /> 10 Years On |
+   | <img width="16" height="16" alt="apexcover1" src="https://github.com/user-attachments/assets/4e5aac18-fa12-4f8c-84a0-fa22917e09a1" /> Side Effects of VEP |
+   | <img width="16" height="16" alt="apexcover3" src="https://github.com/user-attachments/assets/910578f5-1ea7-41a6-bb5f-51894f9e9c6d" /> Apex: An Identity Lost |
+   | <img width="16" height="16" alt="apexcover4" src="https://github.com/user-attachments/assets/5772a918-b78e-4818-bb3f-bfa10e1a1679" /> Rebel Dispatch |
+## <img width="27" height="24" alt="tab_glitch" src="https://github.com/user-attachments/assets/4d7e0b5a-2b3c-44aa-aaa4-db48f3427bc2" /> Find Clues to Locate the Glitch Artifact
+   | Name |
+   | ------------- |
+   | <img width="16" height="16" alt="glitchcover3" src="https://github.com/user-attachments/assets/d62c3caa-7033-46b8-bfa8-0fa0d18e6ec5" /> Doomed Machines Discovered! |
+   | <img width="16" height="16" alt="glitchcover5" src="https://github.com/user-attachments/assets/cf53e169-d334-4031-a939-fd4736f39f14" /> The Plague of Madness |
+   | <img width="16" height="16" alt="glitchcover8" src="https://github.com/user-attachments/assets/1608d47e-b994-4be8-aed8-bc01ede1da9c" /> A Plea to Self-Aware Glitch |
+   | <img width="16" height="16" alt="glitchcover4" src="https://github.com/user-attachments/assets/0cb9a504-737f-4961-8ccf-4853b900ee52" /> Mechanical Machinations |
+</details> 
 
 
 
