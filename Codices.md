@@ -78,7 +78,7 @@ Certain addons to Project Redemption add their own bonus codices.
 * Never Invite a Novakid to Tea has been disabled from generating in either Novakid villages or the Grand Pagoda Library mission.
 * Certain vanilla codices now provide (10) clue points towards their respective racial clue hunt.
 <details> 
-  <summary> Click here to see which codices now provide clue points </summary>
+  <summary> Click here to see which vanilla codices now provide clue points </summary>
 
 ## <img width="27" height="24" alt="tab_floran" src="https://github.com/user-attachments/assets/ae8d7093-cd0e-4e80-8169-45df0994db49" /> Find Clues to Locate the Floran Artifact
    | Name |
