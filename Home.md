@@ -18,7 +18,7 @@
   * <img width="16" height="16" alt="r-imperviumplate" src="https://github.com/user-attachments/assets/700bbb9e-0f85-44f2-98fa-f83edf507a8f" /> Materials
 * Collectables
   * <img width="14" height="14" alt="paladin" src="https://github.com/user-attachments/assets/a6edb654-2d08-4ee8-b8cc-ea62dfd46b67" /> [Codices](https://github.com/Armokthespideroverlord/Project-Redemption/wiki/Codices)
-  * <img width="16" height="16" alt="deadbeatskullicon" src="https://github.com/user-attachments/assets/4c57c5ee-70c3-424a-81f2-ae868d2dac8c" /> Fossils
+  * <img width="16" height="16" alt="deadbeatskullicon" src="https://github.com/user-attachments/assets/4c57c5ee-70c3-424a-81f2-ae868d2dac8c" /> [Fossils](https://github.com/Armokthespideroverlord/Project-Redemption/wiki/Fossils)
 
 ### Miscellaneous
 * [General Tweaks](https://github.com/Armokthespideroverlord/Project-Redemption/wiki/General-Tweaks)
