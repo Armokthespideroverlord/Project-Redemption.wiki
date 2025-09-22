@@ -72,7 +72,7 @@ Certain addons to Project Redemption add their own bonus codices.
 ### Codex Tweaks
 * The various fan made codex entries within the Grand Pagoda Library mission have been assigned to their appropriate racial tabs.
 * Never Invite a Novakid to Tea has been disabled from generating in either Novakid villages or the Grand Pagoda Library mission.
-* Certain vanilla codices now provide clue points towards their respective racial clue hunt.
+* Certain vanilla codices now provide (10) clue points towards their respective racial clue hunt.
 <details> 
   <summary> Click here to see which codices now provide clue points </summary>
 
