@@ -4,7 +4,7 @@ Project Redemption introduces multiple new codex entries that can be found throu
 ### <img width="27" height="24" alt="tab_apex" src="https://github.com/user-attachments/assets/036fcc26-73c8-4ab0-a905-a738db095b4f" /> Apex
 | Name | Found in |
 | ------------- | ------------- |
-| <img width="16" height="16" alt="apexcover4" src="https://github.com/user-attachments/assets/a7800f7d-cad0-4122-b8b1-47d405588417" /> BADS Advisory | Apex Miniknog Base & Apex City Apartments* |
+| <img width="16" height="16" alt="apexcover4" src="https://github.com/user-attachments/assets/a7800f7d-cad0-4122-b8b1-47d405588417" /> BADS Advisory |  Apex City Apartments* & Apex Miniknog Base |
 | <img width="16" height="16" alt="minidef" src="https://github.com/user-attachments/assets/fbf1845e-7557-4877-907a-dac9f3241751" /> The Ministry of Defense | Apex Rebel Camp |
 
 *Enabled by the [Starbound Patch Project](https://steamcommunity.com/sharedfiles/filedetails/?id=1543219534)
