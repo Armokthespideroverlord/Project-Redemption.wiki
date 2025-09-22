@@ -58,6 +58,7 @@ While found under the other codices tab by default, if [Novakid Codices](https:/
 Certain addons to Project Redemption add their own bonus codices.
 <details> 
   <summary> Click here to see addon patch content </summary>
+
    | Name | Found in | Required patch |
    | ------------- | ------------- | ------------- |
    | <img width="16" height="16" alt="protectorsstaffcover" src="https://github.com/user-attachments/assets/78fa1e74-0b2a-4ef5-914a-39aaf8b75424" /> USCM Log PL-24 | Derelict Protectorate Lab | [Starforge: Project Redemption Integration Addon](https://steamcommunity.com/sharedfiles/filedetails/?id=2581675840) |
