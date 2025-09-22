@@ -40,14 +40,13 @@ Project Redemption introduces multiple new codex entries that can be found throu
 | ------------- | ------------- |
 | <img width="16" height="16" alt="hylotuscodex" src="https://github.com/user-attachments/assets/6b62227b-30eb-4c3f-afb5-f7de40ea9950" /> The Hylotl Stewardship | Hylotl Underwater City & Hylotl Surface City |
 
-### <img width="27" height="24" alt="tab_novakid" src="https://github.com/user-attachments/assets/a23a5651-3031-4ca3-9bd3-dfddd6e6be53" /> Novakid*
+### <img width="27" height="24" alt="tab_novakid" src="https://github.com/user-attachments/assets/a23a5651-3031-4ca3-9bd3-dfddd6e6be53" /> Novakid
+While found under the other codices tab by default, if [Novakid Codices](https://steamcommunity.com/sharedfiles/filedetails/?id=1824175379) is installed these will show up under its new tab instead.
 | Name | Found in |
 | ------------- | ------------- |
 | <img width="16" height="16" alt="novakidbio" src="https://github.com/user-attachments/assets/6e07bea5-7676-4e77-9b85-b28940193300" /> Stellar Forges | Novakid Village |
 | <img width="16" height="16" alt="novakidbio" src="https://github.com/user-attachments/assets/6e07bea5-7676-4e77-9b85-b28940193300" /> Celestial Bodies | Novakid Village |
 | <img width="16" height="16" alt="novakidbio" src="https://github.com/user-attachments/assets/6e07bea5-7676-4e77-9b85-b28940193300" /> Bright Minds | Novakid Village |
-
-*While found under the other codices tab by default, if [Novakid Codices](https://steamcommunity.com/sharedfiles/filedetails/?id=1824175379) is installed these will show up under its tab instead
 
 ### Unsorted
 | Name | Found in |
