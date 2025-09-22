@@ -17,7 +17,9 @@ Project Redemption introduces multiple new codex entries that can be found throu
 ### <img width="27" height="24" alt="tab_floran" src="https://github.com/user-attachments/assets/ae8d7093-cd0e-4e80-8169-45df0994db49" /> Floran
 | Name | Found in |
 | ------------- | ------------- |
-| <img width="16" height="16" alt="r-agaran" src="https://github.com/user-attachments/assets/b6e528b8-5c29-4468-b288-61f0d285d2b5" /> The Agaran | Agaran Merchants |
+| <img width="16" height="16" alt="r-agaran" src="https://github.com/user-attachments/assets/b6e528b8-5c29-4468-b288-61f0d285d2b5" /> The Agaran | <img width="38" height="42" alt="Agaran_Icon" src="https://github.com/user-attachments/assets/f2e11efd-8cfe-4867-840b-f4dd1cf4ba12" /> Agaran Merchants* |
+
+*Only on tier 1 planets
 
 ### <img width="27" height="24" alt="tab_glitch" src="https://github.com/user-attachments/assets/4d7e0b5a-2b3c-44aa-aaa4-db48f3427bc2" /> Glitch
 | Name | Found in |
@@ -31,7 +33,7 @@ Project Redemption introduces multiple new codex entries that can be found throu
 | <img width="14" height="14" alt="camoclip" src="https://github.com/user-attachments/assets/66c83267-40a9-420c-86e3-0ed000a11e4a" /> USCM Transmission | USCM Remnant Bunker |
 | <img width="16" height="16" alt="unioncodex" src="https://github.com/user-attachments/assets/ee8287df-db26-4190-a5ce-a79ed3c3462e" /> The Terrene Electorate | Human Campsite |
 | <img width="16" height="16" alt="cultistbroadcast" src="https://github.com/user-attachments/assets/62e1398f-3691-443b-8090-8434a4d6aa11" /> Occasus Broadcast | Cultist Ship |
-| <img width="16" height="16" alt="newspaper" src="https://github.com/user-attachments/assets/0dde7f8d-fd64-41fc-b512-bdf61f87c286" /> Earth Obliterated! | Newspaper Stand* |
+| <img width="16" height="16" alt="newspaper" src="https://github.com/user-attachments/assets/0dde7f8d-fd64-41fc-b512-bdf61f87c286" /> Earth Obliterated! | <img width="24" height="24" alt="icon" src="https://github.com/user-attachments/assets/7de26e6c-2c2f-4428-a6b6-52c2794837ff" /> Newspaper Stand* |
 
 *Enabled through the [Bookstore](https://steamcommunity.com/sharedfiles/filedetails/?id=1108897518) mod
 
