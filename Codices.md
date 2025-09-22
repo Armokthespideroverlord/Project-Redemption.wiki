@@ -55,6 +55,23 @@ While found under the other codices tab by default, if [Novakid Codices](https:/
 | <img width="16" height="16" alt="r-penguinhistory" src="https://github.com/user-attachments/assets/d311caf9-b7e6-4def-872c-b139ed503624" /> The March of the Penguins | Penguin Ship & Arctic Penguin Microdungeons |
 | <img width="16" height="16" alt="r-peacekeepercover" src="https://github.com/user-attachments/assets/6ad0762c-d1ae-4dfd-bb0e-cdad78132c58" /> Peacekeeper Rule Book | Peacekeeper Store |
 
+Certain addons to Project Redemption add their own bonus codices.
+<details> 
+  <summary> Click here to see addon patch content </summary>
+   | Name | Found in | Required patch |
+   | ------------- | ------------- | ------------- |
+   | <img width="16" height="16" alt="protectorsstaffcover" src="https://github.com/user-attachments/assets/78fa1e74-0b2a-4ef5-914a-39aaf8b75424" /> USCM Log PL-24 | Derelict Protectorate Lab | [Starforge: Project Redemption Integration Addon](https://steamcommunity.com/sharedfiles/filedetails/?id=2581675840) |
+   | <img width="16" height="16" alt="nostoslog" src="https://github.com/user-attachments/assets/14392e37-e0fd-4502-9c13-cc2d1a7063f6" /> The Ruin of a World | NostOS Intro Mission | [NostOs - Project Redemption Addon](https://steamcommunity.com/sharedfiles/filedetails/?id=2742737324) |
+   | <img width="16" height="16" alt="protectoratelog" src="https://github.com/user-attachments/assets/005fc4cf-080d-4ee4-a553-6ee4a482bf3c" /> Protector's Log - U5C3 | "The Hero's Completion" quest reward | [Chaos Weapons + Project Redemption Integration Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=2908137656) |
+   | <img width="16" height="16" alt="agedletter" src="https://github.com/user-attachments/assets/3a6592c3-7070-4cf0-982f-58c6fe062156" /> Humanity's Betrayal | Human Prison | Chaos Weapons + Project Redemption Integration Patch |
+   | <img width="16" height="16" alt="grayspecdisc" src="https://github.com/user-attachments/assets/5c86831c-8f42-448a-b807-4a63e567648a" /> USCM Dev Report M-067 | Human Prison | Chaos Weapons + Project Redemption Integration Patch |
+   | <img width="16" height="16" alt="guardiancover1" src="https://github.com/user-attachments/assets/34771a1b-7e7a-4fb1-aec5-801515715bcd" /> About The Terrene Guardians | Terrene Guardian microdungeons | [Maple32 + Project Redemption Joint Operation](https://steamcommunity.com/sharedfiles/filedetails/?id=3023394578) |
+</details>
+
+
+
+
+
 
 
 
