@@ -6,7 +6,7 @@
 ### Exploration
 * [Structures](https://github.com/Armokthespideroverlord/Project-Redemption/wiki/Structures)
 * [Monsters](https://github.com/Armokthespideroverlord/Project-Redemption/wiki/Monsters)
-* NPCs
+* [NPCs](https://github.com/Armokthespideroverlord/Project-Redemption/wiki/NPCs)
 
 ### Items
 * Equipment
