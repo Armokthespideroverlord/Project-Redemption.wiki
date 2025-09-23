@@ -3,19 +3,19 @@ Project Redemption introduces a variety of new structures to the game.
 # Major Dungeons
 | Name | Race | ID |
 | ------------- | ------------- | ------------- |
-| <img width="16" height="16" alt="marinesignicon" src="https://github.com/user-attachments/assets/a66cdebd-c23c-4a67-a806-e8bd0e881ad3" /> USCM Remnant Bunker| <img width="25" height="24" alt="humanmale" src="https://github.com/user-attachments/assets/d601d098-8a77-4dd6-ad67-c6e9a2210fd0" /> Human | r-USCMbunker |
+| <img width="16" height="16" alt="marinesignicon" src="https://github.com/user-attachments/assets/a66cdebd-c23c-4a67-a806-e8bd0e881ad3" /> **USCM Remnant Bunker** | <img width="25" height="24" alt="humanmale" src="https://github.com/user-attachments/assets/d601d098-8a77-4dd6-ad67-c6e9a2210fd0" /> Human | r-USCMbunker |
 
 # Microdungeons
 | Name | Biome | ID |
 | ------------- | ------------- | ------------- |
-| <img width="25" height="24" alt="penguinmale" src="https://github.com/user-attachments/assets/5cd7784b-78c5-4084-8b67-3eeda0827941" /> Penguin Microdungeons | <img width="16" height="16" alt="arctic" src="https://github.com/user-attachments/assets/2604988d-499e-4691-9741-6b2838cd8fba" /> Arctic | r-arcticmicrodungeons |
-| <img width="16" height="16" alt="asteroids" src="https://github.com/user-attachments/assets/281e54bb-76eb-4178-acd5-bad9f67f0719" /> Meteor Microdungeons | <img width="16" height="16" alt="magma" src="https://github.com/user-attachments/assets/9254bef3-8833-4c3b-8464-330a8b3ea4ae" /> Lava | r-magmamicrodungeons |
-| <img width="9" height="9" alt="icons (2)" src="https://github.com/user-attachments/assets/4be44e19-189c-4331-9dfb-fd6d5a1433bb" /> False Harbinger microdungeon | <img width="16" height="16" alt="midnight" src="https://github.com/user-attachments/assets/3a2987fc-b41b-4b93-a20d-05a660cb741a" /> Midnight | armok-darkundergroundchamber |
+| <img width="25" height="24" alt="penguinmale" src="https://github.com/user-attachments/assets/5cd7784b-78c5-4084-8b67-3eeda0827941" /> **Penguin Microdungeons** | <img width="16" height="16" alt="arctic" src="https://github.com/user-attachments/assets/2604988d-499e-4691-9741-6b2838cd8fba" /> Arctic | r-arcticmicrodungeons |
+| <img width="16" height="16" alt="asteroids" src="https://github.com/user-attachments/assets/281e54bb-76eb-4178-acd5-bad9f67f0719" /> **Meteor Microdungeons** | <img width="16" height="16" alt="magma" src="https://github.com/user-attachments/assets/9254bef3-8833-4c3b-8464-330a8b3ea4ae" /> Lava | r-magmamicrodungeons |
+| <img width="9" height="9" alt="icons (2)" src="https://github.com/user-attachments/assets/4be44e19-189c-4331-9dfb-fd6d5a1433bb" /> **False Harbinger microdungeon** | <img width="16" height="16" alt="midnight" src="https://github.com/user-attachments/assets/3a2987fc-b41b-4b93-a20d-05a660cb741a" /> Midnight | armok-darkundergroundchamber |
 
 # Space Dungeons
 | Name | Type | Race | ID |
 | ------------- | ------------- | ------------- | ------------- |
-| <img width="16" height="15" alt="npcship" src="https://github.com/user-attachments/assets/71e3c34e-20dc-42ce-8381-4702fcd7da44" /> USCM Remnant Freighter | <img width="16" height="15" alt="npcship" src="https://github.com/user-attachments/assets/71e3c34e-20dc-42ce-8381-4702fcd7da44" /> Hostile NPC Ship | <img width="25" height="24" alt="humanmale" src="https://github.com/user-attachments/assets/d601d098-8a77-4dd6-ad67-c6e9a2210fd0" /> Human | r-USCMship |
+| <img width="16" height="15" alt="npcship" src="https://github.com/user-attachments/assets/71e3c34e-20dc-42ce-8381-4702fcd7da44" /> **USCM Remnant Freighter** | <img width="16" height="15" alt="npcship" src="https://github.com/user-attachments/assets/71e3c34e-20dc-42ce-8381-4702fcd7da44" /> Hostile NPC Ship | <img width="25" height="24" alt="humanmale" src="https://github.com/user-attachments/assets/d601d098-8a77-4dd6-ad67-c6e9a2210fd0" /> Human | r-USCMship |
 
 # Miscellaneous
 * New room variants have been added to Glitch Dungeon Crawlers featuring Glitch Necromancer NPCs and Glitch Undead monsters.
