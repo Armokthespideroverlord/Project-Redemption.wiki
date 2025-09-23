@@ -4,7 +4,7 @@
 
 ## Navigation
 ### Exploration
-* Dungeons
+* [Structures](https://github.com/Armokthespideroverlord/Project-Redemption/wiki/Structures)
 * Monsters
 * NPCs
 
