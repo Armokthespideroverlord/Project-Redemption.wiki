@@ -22,3 +22,4 @@
 
 ### Miscellaneous
 * [General Tweaks](https://github.com/Armokthespideroverlord/Project-Redemption/wiki/General-Tweaks)
+* [Integrations](https://github.com/Armokthespideroverlord/Project-Redemption/wiki/Integrations)
