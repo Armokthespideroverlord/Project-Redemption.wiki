@@ -14,12 +14,16 @@ Project Redemption introduces a variety of non playable characters to the game.
 | **USCM Remnant Marine** | <img width="25" height="24" alt="humanmale" src="https://github.com/user-attachments/assets/25e0f4e5-dc8c-4d3f-9deb-530003246b63" /> Human | USCM Remnant structures |
 | **Necromancer** | <img width="25" height="24" alt="robotmale" src="https://github.com/user-attachments/assets/9687ab4d-50ec-40fc-a79a-6b32d1fc8359" /> Glitch | Glitch Dungeon Crawler |
 
-# Misc
+# NPC tweaks
 
-* The Outpost features several NPC related additions and tweaks:
+* The Human found camping at the entrance of the Mines now hints that the Broken Broadsword and Damaged Handgun can be repaied.
+
+* The Outpost/Ark features several NPC related additions and tweaks:
   * Several unused NPCs meant to show up in the outpost have been enabled.
   * The key trader will now also accept Solarium Stars in exchange for keys.
   * A lost and found merchant will show up at the far end of the Ark after the Erchius Mining Facility has been completed.
+  * Esther, Nuru, Koichi, Tonauac, and the Baron all have new lines of lore dialogue.
+
 
 
 
