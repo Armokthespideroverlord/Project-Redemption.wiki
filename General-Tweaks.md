@@ -24,7 +24,8 @@ Project Redemption includes a variety of small tweaks to the game's content, non
 * The Protector's Mech body has been buffed to receive both maximum defense and energy values.
 * The Solus Katana Mech arm has been buffed to deal more damage. 
 
-### Crafting Balance Tweaks
+### Balance Tweaks
 * Perfectly Generic Items now require Solarium Stars to obtain at Treasured Trophies.
 * The Adaptable Crossbow now requires Durasteel to craft.
 * The Lazercaster is not only obtainable at the final tier of Peacekeeper Store.
+* Beakeasy's Barkeeper will only offer the Dreadwing quest after the Floran Mission has been beaten.
