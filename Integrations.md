@@ -1,0 +1,28 @@
+Project Redemption has built-in patches supporting many mods, as to avoid creating an exorbitant amount of addon patches with very little value on their own, additionally it also has support from other mods for it.
+
+# Built-In Support
+The following mods have native support from Project Redemption:
+* [**More Planet Info**](https://steamcommunity.com/workshop/filedetails/?id=1117007107) - USCM Remnant Bunker and Impervium ore are enabled to show up in MPI's planet descriptions.
+* [**Planet Search**](https://steamcommunity.com/sharedfiles/filedetails/?id=3269792617) - the USCM Remnant Bunker is able to be searched for under its proper name and has its own icon.
+* [**Book of Spirits**](https://steamcommunity.com/workshop/filedetails/?id=3060280131) - most NPCs and Monsters in Project Redemption supported.
+* [**Extra Elithian Events**](https://steamcommunity.com/sharedfiles/filedetails/?id=3508201411) - adds the Heavy Triplod to the Drop Pod event's rare monsters pool.
+* [**Plushbound+**](https://steamcommunity.com/sharedfiles/filedetails/?id=3542289833) - Impervium ore sample added to ore sample popball's pool.
+* [**Bookstore**](https://steamcommunity.com/sharedfiles/filedetails/?id=1108897518) and [**Codex - A bookstore addon**](https://steamcommunity.com/sharedfiles/filedetails/?id=1109790315) - All codices within Project Redemption are implemented into both the bookstore and newsstand, also enables a new codex entry and postcard item for the newsstand.
+* [**Customizable Shuttlecraft**](https://steamcommunity.com/sharedfiles/filedetails/?id=1102394541) - adds a new ship signature for the USCM Remnant Freighter as well as Peacekeeper shuttlecraft encounters, in addition to a new Peacekeeper decal for shuttlecraft.
+* Support for the new intro missions added by the following mods (You should be able to find the Damaged Handgun in these, as it made contextual sense for them):
+  * [**Origins of Species**](https://community.playstarbound.com/resources/origins-of-species.5922/)
+  * [**Racial Intros**](https://steamcommunity.com/sharedfiles/filedetails/?id=1455563291)
+  * [**Ashspeakers' The House of Peace (prev. EP's Shadow Expansion)**](https://steamcommunity.com/workshop/filedetails/?id=1886733005)
+  * [**Whobound**](https://steamcommunity.com/workshop/filedetails/?id=953528708) (Gallifreyan intro only)
+* And lastly support for the following mod's planets (so that USCM Remnant Bunkers can show up on them):
+  * [**Extended Story**](https://steamcommunity.com/sharedfiles/filedetails/?id=899795176) (all planets but Forgotten, Halloween, and Supervoid)
+  * [**Banshee's Universe Expansion (New stars with 19 New Biomes With Planets Tiers 7-10)**](https://steamcommunity.com/sharedfiles/filedetails/?id=2032258885) (all but Impervious and its ocean type planets)
+  * [**Hallowed Planets: LEGACY**](https://steamcommunity.com/sharedfiles/filedetails/?id=1973038872) (Not on Hallowed Oceans)
+  * [**Magnetic Planets**](https://steamcommunity.com/sharedfiles/filedetails/?id=1138527530)
+  * [**Crystal Planets**](https://steamcommunity.com/sharedfiles/filedetails/?id=1090233799)
+  * [**Thermal Surge Planets**](https://steamcommunity.com/sharedfiles/filedetails/?id=2552968317)
+  * [**Tentacle Planets**](https://steamcommunity.com/sharedfiles/filedetails/?id=1436287529)
+  * [**The Ironsides**](https://steamcommunity.com/sharedfiles/filedetails/?id=2177711780) Grey Expanse planets)
+  * [**Lepidia**](https://steamcommunity.com/sharedfiles/filedetails/?id=1755805853) (Gloamfall planets)
+  * [**Winter Planet Pack**](https://steamcommunity.com/sharedfiles/filedetails/?id=2233339365) (Winter Jungle planets)
+  * [**Arctic Everwood Planets**](https://steamcommunity.com/sharedfiles/filedetails/?id=2491627322)
