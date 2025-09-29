@@ -22,7 +22,7 @@ The following mods have native support from Project Redemption:
   * [**Crystal Planets**](https://steamcommunity.com/sharedfiles/filedetails/?id=1090233799)
   * [**Thermal Surge Planets**](https://steamcommunity.com/sharedfiles/filedetails/?id=2552968317)
   * [**Tentacle Planets**](https://steamcommunity.com/sharedfiles/filedetails/?id=1436287529)
-  * [**The Ironsides**](https://steamcommunity.com/sharedfiles/filedetails/?id=2177711780) Grey Expanse planets)
+  * [**The Ironsides**](https://steamcommunity.com/sharedfiles/filedetails/?id=2177711780) (Grey Expanse planets)
   * [**Lepidia**](https://steamcommunity.com/sharedfiles/filedetails/?id=1755805853) (Gloamfall planets)
   * [**Winter Planet Pack**](https://steamcommunity.com/sharedfiles/filedetails/?id=2233339365) (Winter Jungle planets)
   * [**Arctic Everwood Planets**](https://steamcommunity.com/sharedfiles/filedetails/?id=2491627322)
