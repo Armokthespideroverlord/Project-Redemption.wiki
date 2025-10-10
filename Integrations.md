@@ -26,6 +26,8 @@ The following mods have native support from Project Redemption:
   * [**Lepidia**](https://steamcommunity.com/sharedfiles/filedetails/?id=1755805853) (Gloamfall planets)
   * [**Winter Planet Pack**](https://steamcommunity.com/sharedfiles/filedetails/?id=2233339365) (Winter Jungle planets)
   * [**Arctic Everwood Planets**](https://steamcommunity.com/sharedfiles/filedetails/?id=2491627322)
+  * [**Variety is the spice of the Universe REBORN**](https://steamcommunity.com/sharedfiles/filedetails/?id=3552917909)
+  * [**AR Kashmir**](https://steamcommunity.com/sharedfiles/filedetails/?id=3584303451)
 
 # Support from other mods:
 The following mods have built-in integration with Project Redemption:
