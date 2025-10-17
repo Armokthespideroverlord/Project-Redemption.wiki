@@ -1,6 +1,6 @@
 While I may ultimately be the brains behind this mod, I wouldn't be here without the help and support of many others, to each and every one of you, thank you immensely for helping to realize my dreams.
 
-First off before I list everyone else, I just want to give huge thanks to Chucklefish games and their CEO Tiy for making Starbound a reality in the first place. With how messy game development can be, as Starbound's at least initially was, I'm immensely grateful that they were able to release it at all, something not enough people appreciate. It's easily one of my favorite sandbox games by far, and if they hadn't had the foresight to have built in mod support for this game, I doubt this mod, or perhaps any, would have existed at all.
+First off before I list everyone else, I just want to give huge thanks to Chucklefish games and their CEO Tiy for making Starbound a reality in the first place. With how messy game development can be, as Starbound's at least initially was, I'm immensely grateful that they were able to release it at all and make something good of it, something not enough people appreciate. It's easily one of my favorite sandbox games by far, and if they hadn't had the foresight to have built in mod support for this game, I doubt this mod, or perhaps any, would have existed at all.
 
 Coding support, the blood and guts of this mod:
 * Silver Sokolova for lua assistance and some patch files.
