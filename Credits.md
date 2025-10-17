@@ -27,4 +27,5 @@ Misc:
 * Lemon Drops, for the Heavy Triplod and various bugfixes.
 
 And finally, you, the Player, the User, the Protector, whatever title you choose to name yourself with. thank you for using this mod, it may not be much, but it represents at least a good deal of work. I hope that you enjoy it as much as I enjoy the game it's made to give back to :)
+
 -Armok
