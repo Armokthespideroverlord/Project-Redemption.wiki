@@ -11,6 +11,6 @@ Project Redemption introduces a few new monsters.
 
 # Non-Capturable Monsters
 
-| Name | Spawns in | Drop | ID |
+| Name | Location | Drop | ID |
 | ------------- | ------------- | ------------- | ------------- |
 | <img width="15" height="29" alt="r-glitchundead (1)" src="https://github.com/user-attachments/assets/668669e1-1044-4532-ace2-1d9c2de287d9" /> **Glitch Undead** | Glitch Dungeon Crawler | N/A | r-glitchundead |
