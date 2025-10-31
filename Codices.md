@@ -18,6 +18,8 @@ Project Redemption introduces multiple new codex entries that can be found throu
 | Name | Found in |
 | ------------- | ------------- |
 | <img width="16" height="16" alt="r-agaran" src="https://github.com/user-attachments/assets/b6e528b8-5c29-4468-b288-61f0d285d2b5" /> **The Agaran** | <img width="38" height="42" alt="Agaran_Icon" src="https://github.com/user-attachments/assets/f2e11efd-8cfe-4867-840b-f4dd1cf4ba12" /> Agaran Merchants* |
+| <img width="16" height="16" alt="florancover5" src="https://github.com/user-attachments/assets/e682169f-0a79-4400-869c-f8b31b4d5a2e" /> **The Great Hunt** | Floran Treetop Village & Floran Hut Village |
+
 
 *Only on tier 1 planets
 
