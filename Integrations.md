@@ -29,6 +29,8 @@ The following mods have native support from Project Redemption:
   * [**Alpha Worlds**](https://steamcommunity.com/sharedfiles/filedetails/?id=3486212673) (Living Flesh, Geode Rock, and Dark Hive planets)
   * [**Variety is the spice of the Universe REBORN**](https://steamcommunity.com/sharedfiles/filedetails/?id=3552917909) (All planets)
   * [**AR Kashmir**](https://steamcommunity.com/sharedfiles/filedetails/?id=3584303451) (All planets)
+  * [**ItA - Tidewater & Mountainous Biomes Reborn**](https://steamcommunity.com/sharedfiles/filedetails/?id=3597792801) (Mountainous planets)
+  * [**Starbound Side Stories Reborn**](https://steamcommunity.com/sharedfiles/filedetails/?id=3597807809) (Desert, Savannah, Jungle, Alien, Midnight, Volcanic, and Scorched planet variants)
 
 # Support from other mods:
 The following mods have built-in integration with Project Redemption:
