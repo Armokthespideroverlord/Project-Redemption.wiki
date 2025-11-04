@@ -21,7 +21,7 @@ Project Redemption introduces multiple new codex entries that can be found throu
 | <img width="16" height="16" alt="florancover5" src="https://github.com/user-attachments/assets/e682169f-0a79-4400-869c-f8b31b4d5a2e" /> **The Great Hunt** | Floran Treetop Village & Floran Hut Village |
 
 
-*Only on tier 1 planets
+*Only on tier 1 planets/encounters
 
 ### <img width="27" height="24" alt="tab_glitch" src="https://github.com/user-attachments/assets/4d7e0b5a-2b3c-44aa-aaa4-db48f3427bc2" /> Glitch
 | Name | Found in |
