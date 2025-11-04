@@ -40,3 +40,4 @@ The following mods have built-in integration with Project Redemption:
 * [**Novakid Codices**](https://steamcommunity.com/sharedfiles/filedetails/?id=1824175379) Supports Novakid codices.
 * [**Modded Legendary Tooltips**](https://steamcommunity.com/sharedfiles/filedetails/?id=3314133513) Support for all unique weapons.
 * [**Universal Wardrobe**](https://steamcommunity.com/sharedfiles/filedetails/?id=3492414889) adds more outfit variety to USCM Remnant Marines.
+* [**Historical Armor and Clothes - NPC Distribution**](https://steamcommunity.com/sharedfiles/filedetails/?id=3544550780) adds more variety to the outfits of Glitch Necromancers.
