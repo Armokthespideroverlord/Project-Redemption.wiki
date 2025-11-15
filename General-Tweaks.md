@@ -21,7 +21,6 @@ Project Redemption includes a variety of small tweaks to the game's content, non
 
 ### Mech Tweaks
 * Both Protectorate Blue and Gold are added to the available mech colors.
-* The Protector's Mech body has been buffed to receive both maximum defense and energy values.
 * The Solus Katana Mech arm has been buffed to deal more damage. 
 
 ### Balance Tweaks
