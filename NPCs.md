@@ -18,6 +18,8 @@ Project Redemption introduces a variety of non playable characters to the game.
 
 * The Human found camping at the entrance of the Mines now hints that the Broken Broadsword and Damaged Handgun can be repaied.
 
+* Crew members and wandering merchants have both been made immune to poison and lava.
+
 * The Outpost/Ark features several NPC related additions and tweaks:
   * Several unused NPCs meant to show up in the outpost have been enabled.
   * The key trader will now also accept Solarium Stars in exchange for keys.
