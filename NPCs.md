@@ -16,7 +16,7 @@ Project Redemption introduces a variety of non playable characters to the game.
 
 # NPC tweaks
 
-* The Human found camping at the entrance of the Mines now hints that the Broken Broadsword and Damaged Handgun can be repaied.
+* The Human found camping at the entrance of the Mines now hints that the Broken Broadsword and Damaged Handgun can be repaired.
 
 * Crew members and wandering merchants have both been made immune to poison and lava.
 
