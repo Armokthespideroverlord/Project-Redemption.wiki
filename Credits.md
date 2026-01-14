@@ -21,7 +21,7 @@ Spriting support, the face of the mod:
 
 Misc:
 * Lorenerd11/Ellie, both for being a good friend and fellow canon fan, also behind various lore concepts in this mod and some of its codex entries.
-* Mono the Monitor, another good friend, who made some pretty nifty pieces of fanart for this mod (at my suggestion of course :P).
+* Mono the Monitor, another good friend, who made some pretty nifty pieces of fanart for this mod (some of them commissioned of course :P).
 * CaptainRustbolt21, for some minor editorial work on some of this mod's codices.
 * Skulgan, for the Novakid dialogue the Lost and Found npc now uses.
 * Lemon Drops, for the Heavy Triplod and various bugfixes.
