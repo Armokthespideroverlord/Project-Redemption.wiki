@@ -8,7 +8,7 @@ The following mods have native support from Project Redemption:
 * [**Extra Elithian Events**](https://steamcommunity.com/sharedfiles/filedetails/?id=3508201411) - adds the Heavy Triplod to the Drop Pod event's rare monsters pool.
 * [**Plushbound+**](https://steamcommunity.com/sharedfiles/filedetails/?id=3542289833) - Impervium ore sample added to ore sample popball's pool.
 * [**Bookstore**](https://steamcommunity.com/sharedfiles/filedetails/?id=1108897518) and [**Codex - A bookstore addon**](https://steamcommunity.com/sharedfiles/filedetails/?id=1109790315) - All codices within Project Redemption are implemented into both the bookstore and newsstand, also enables a new codex entry and postcard item for the newsstand.
-* [**Customizable Shuttlecraft**](https://steamcommunity.com/sharedfiles/filedetails/?id=1102394541) - adds a new ship signature for the USCM Remnant Freighter as well as Peacekeeper shuttlecraft encounters, in addition to a new Peacekeeper decal for shuttlecraft.
+* [**Customizable Shuttlecraft**](https://steamcommunity.com/sharedfiles/filedetails/?id=1102394541) - adds a new ship signature for the USCM Remnant Freighter as well as Peacekeeper shuttlecraft encounters, also adds a new Peacekeeper decal for shuttlecraft.
 * [**Elithian Races Mod**](https://steamcommunity.com/sharedfiles/filedetails/?id=850109963) - Heavy Triplod supports Elithian elemental damage types and electromagnetic extractor.
 * Support for the new intro missions added by the following mods (You should be able to find the Damaged Handgun in these, as it made contextual sense for them):
   * [**Origins of Species**](https://community.playstarbound.com/resources/origins-of-species.5922/)
