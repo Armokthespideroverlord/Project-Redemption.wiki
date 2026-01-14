@@ -2,7 +2,7 @@ Project Redemption has built-in patches supporting many mods, as to avoid creati
 
 # Built-In Support
 The following mods have native support from Project Redemption:
-* [**More Planet Info**](https://steamcommunity.com/workshop/filedetails/?id=1117007107) - USCM Remnant Bunker and Impervium ore are enabled to show up in MPI's planet descriptions.
+* [**More Planet Info**](https://steamcommunity.com/workshop/filedetails/?id=1117007107) - USCM Remnant Bunker support.
 * [**Planet Search**](https://steamcommunity.com/sharedfiles/filedetails/?id=3269792617) - the USCM Remnant Bunker is able to be searched for under its proper name and has its own icon.
 * [**Book of Spirits**](https://steamcommunity.com/workshop/filedetails/?id=3060280131) - most NPCs and Monsters in Project Redemption supported.
 * [**Extra Elithian Events**](https://steamcommunity.com/sharedfiles/filedetails/?id=3508201411) - adds the Heavy Triplod to the Drop Pod event's rare monsters pool.
