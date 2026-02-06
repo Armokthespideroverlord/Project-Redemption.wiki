@@ -33,7 +33,7 @@ The following mods have native support from Project Redemption:
   * [**ItA - Tidewater & Mountainous Biomes Reborn**](https://steamcommunity.com/sharedfiles/filedetails/?id=3597792801) (Mountainous planets)
   * [**Starbound Side Stories Reborn**](https://steamcommunity.com/sharedfiles/filedetails/?id=3597807809) (Desert, Savannah, Jungle, Alien, Midnight, Volcanic, and Scorched planet variants)
 
-# Support from other mods:
+# Support from other mods
 The following mods have built-in integration with Project Redemption:
 * [**Armor Augments Reborn**](https://steamcommunity.com/sharedfiles/filedetails/?id=3275844545) Most armor sets should be supported by this mod.
 * [**Detailed Ship Descriptions**](https://steamcommunity.com/sharedfiles/filedetails/?id=2548423095) USCM Remnant Ships supported.
@@ -42,3 +42,29 @@ The following mods have built-in integration with Project Redemption:
 * [**Modded Legendary Tooltips**](https://steamcommunity.com/sharedfiles/filedetails/?id=3314133513) Support for all unique weapons.
 * [**Universal Wardrobe**](https://steamcommunity.com/sharedfiles/filedetails/?id=3492414889) adds more outfit variety to USCM Remnant Marines.
 * [**Historical Armor and Clothes - NPC Distribution**](https://steamcommunity.com/sharedfiles/filedetails/?id=3544550780) adds more variety to the outfits of Glitch Necromancers.
+* [**Mining Tool Consolidation (Starburst + Betabound + Redemption)**](https://steamcommunity.com/sharedfiles/filedetails/?id=3653367811) Disables mining tool recipes from Project Redemption in favor of Starburst's.
+
+# Integration/Addon patches
+The following mods serve as patches between Project Redemption and other mods or simply standalone patches to tweak things within Project Redemption itself:
+* Integrations:
+  * [**FU-Redemption Integration Patch**](https://steamcommunity.com/sharedfiles/filedetails/?id=2185949973)
+  * [**Starforge: Project Redemption Integration Addon**](https://steamcommunity.com/sharedfiles/filedetails/?id=2581675840)
+  * [**Anom's Outpost Overhaul - Project Redemption Patch**](https://steamcommunity.com/sharedfiles/filedetails/?id=2672213160)
+  * [**NostOs - Project Redemption Addon**](https://steamcommunity.com/sharedfiles/filedetails/?id=2742737324)
+  * [**K'Rakoth Mod: Project Redemption Patch**](https://steamcommunity.com/sharedfiles/filedetails/?id=2821879793) (**made in collaboration with Angry Turret**)
+  * [**Chaos Weapons + Project Redemption Integration Patch**](https://steamcommunity.com/sharedfiles/filedetails/?id=2908137656) (**made in collaboration with Prodigy**)
+  * [**DigitalCraftingRedemption**](https://steamcommunity.com/sharedfiles/filedetails/?id=2920302042) (**by thelich**)
+  * [**Maple32 + Project Redemption Joint Operation**](https://steamcommunity.com/sharedfiles/filedetails/?id=3023394578) (**made in collaboration with Lemon Drops**)
+  * [**More Bars! (Project Redemption Compatibility Patch)**](https://steamcommunity.com/sharedfiles/filedetails/?id=2920302042) (**by Noche**)
+  * [**Wildfire x PR Compatch**](https://steamcommunity.com/sharedfiles/filedetails/?id=3494049359)
+  * [**Starburst Tooltips for Project Redemption**](https://steamcommunity.com/sharedfiles/filedetails/?id=3568407293) (**by Partonetrain**)
+  * [**Reduced Platinum (Betabound + Project Redemption)**](https://steamcommunity.com/sharedfiles/filedetails/?id=3630010617) (**by Lapideus✨**)
+  * [**Unified Impervium (Betabound + Project Redemption)**](https://steamcommunity.com/sharedfiles/filedetails/?id=3617995706) (**by Lapideus✨**)
+* Addons:
+  * [**Default Ruin Tier**](https://steamcommunity.com/sharedfiles/filedetails/?id=2233390583)
+  * [**Zerotap Redemption Edition**](https://steamcommunity.com/sharedfiles/filedetails/?id=2010696770)
+  * [**Understaffed Peacekeepers**](https://steamcommunity.com/sharedfiles/filedetails/?id=3133450581) (**by Lemon Drops**)
+
+# Localization:
+* **English (default)**
+* [**Simplified Chinese**](https://steamcommunity.com/sharedfiles/filedetails/?id=3181365605)
