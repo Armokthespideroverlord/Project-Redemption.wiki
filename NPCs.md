@@ -16,6 +16,8 @@ Project Redemption introduces a variety of non playable characters to the game.
 
 # NPC tweaks
 
+* Villager and Wandering Merchant type NPCs have a chance to call in Peacekeepers, either regular or the heavy variant, to defend them if under attack, including from the player.
+
 * The Human found camping at the entrance of the Mines now hints that the Broken Broadsword and Damaged Handgun can be repaired.
 
 * Crew members and wandering merchants have both been made immune to poison and lava.
