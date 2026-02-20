@@ -43,6 +43,7 @@ The following mods have built-in integration with Project Redemption:
 * [**Universal Wardrobe**](https://steamcommunity.com/sharedfiles/filedetails/?id=3492414889) adds more outfit variety to USCM Remnant Marines.
 * [**Historical Armor and Clothes - NPC Distribution**](https://steamcommunity.com/sharedfiles/filedetails/?id=3544550780) adds more variety to the outfits of Glitch Necromancers.
 * [**Mining Tool Consolidation (Starburst + Betabound + Redemption)**](https://steamcommunity.com/sharedfiles/filedetails/?id=3653367811) Disables mining tool recipes from Project Redemption in favor of Starburst's.
+* [**Protectorate Codex Tab - Many Tabs Addon**](https://steamcommunity.com/sharedfiles/filedetails/?id=3670175090) Supports applicable codices from both Project Redemption itself and its addons.
 
 # Integration/Addon patches
 The following mods serve as patches between Project Redemption and other mods or simply standalone patches to tweak things within Project Redemption itself:
