@@ -32,6 +32,7 @@ The following mods have native support from Project Redemption:
   * [**AR Kashmir**](https://steamcommunity.com/sharedfiles/filedetails/?id=3584303451) (All planets)
   * [**ItA - Tidewater & Mountainous Biomes Reborn**](https://steamcommunity.com/sharedfiles/filedetails/?id=3597792801) (Mountainous planets)
   * [**Starbound Side Stories Reborn**](https://steamcommunity.com/sharedfiles/filedetails/?id=3597807809) (Desert, Savannah, Jungle, Alien, Midnight, Volcanic, and Scorched planet variants)
+  * [**LostBound**]](https://steamcommunity.com/sharedfiles/filedetails/?id=3440851272) (Frost City planets)
 
 # Support from other mods
 The following mods have built-in integration with Project Redemption:
