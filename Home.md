@@ -3,7 +3,7 @@
 > [!WARNING]
 > This wiki is currently in an incomplete, WIP state, pardon the construction tape!
 
-**Project Redemption** is a miscellaneous content mod for Starbound with a particular focus on expanding and extrapolating upon the game's lore in a manner consistent with the canon continuity, all while aiming to be as vanilla+ in content as it can possibly be in general.
+**Project Redemption** is a miscellaneous content mod for Starbound with a particular focus on expanding and extrapolating upon the game's lore in a manner consistent with the canon continuity, all while aiming to be as vanilla+ in content as it can possibly be.
 
 ## Navigation
 ### Exploration
