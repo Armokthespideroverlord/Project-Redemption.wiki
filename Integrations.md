@@ -62,10 +62,13 @@ The following mods serve as patches between Project Redemption and other mods or
   * [**Starburst Tooltips for Project Redemption**](https://steamcommunity.com/sharedfiles/filedetails/?id=3568407293) (**by Partonetrain**)
   * [**Reduced Platinum (Betabound + Project Redemption)**](https://steamcommunity.com/sharedfiles/filedetails/?id=3630010617) (**by Lapideus✨**)
   * [**Unified Impervium (Betabound + Project Redemption)**](https://steamcommunity.com/sharedfiles/filedetails/?id=3617995706) (**by Lapideus✨**)
+  * [**Vex's Unfinished Collection of Tools, Weapons, and Other Things**](https://steamcommunity.com/sharedfiles/filedetails/?id=2121440880) (**by NoctisTheBogWitch**)
+  * [**Noctis's Platinum 1 Ore = 2 Bars Standalone**](https://steamcommunity.com/sharedfiles/filedetails/?id=3281851339) (**by NoctisTheBogWitch**)
 * Addons:
   * [**Default Ruin Tier**](https://steamcommunity.com/sharedfiles/filedetails/?id=2233390583)
   * [**Zerotap Redemption Edition**](https://steamcommunity.com/sharedfiles/filedetails/?id=2010696770)
   * [**Understaffed Peacekeepers**](https://steamcommunity.com/sharedfiles/filedetails/?id=3133450581) (**by Lemon Drops**)
+  * [**Patch Remnants: Protector's Wand**](https://steamcommunity.com/sharedfiles/filedetails/?id=3695434160) (**made in collaboration with Prodigy)
 
 # Localization:
 * **English (default)**
