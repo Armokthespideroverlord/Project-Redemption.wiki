@@ -27,6 +27,7 @@ Project Redemption introduces a variety of non playable characters to the game.
 * Deadbeat Bruisers now use both sprite variants of the NPC Deadbeat Axe.
 
 * The Outpost/Ark features several NPC related additions and tweaks:
+  * Friendly USCM Remnant Marines have been added to the Outpost visitors pool.
   * Several unused NPCs meant to show up in the outpost have been enabled.
   * The key trader will now also accept Solarium Stars in exchange for keys.
   * A lost and found merchant will show up at the far end of the Ark after the Erchius Mining Facility has been completed.
