@@ -22,6 +22,10 @@ Project Redemption introduces a variety of non playable characters to the game.
 
 * Crew members and wandering merchants have both been made immune to poison and lava.
 
+* Deadbeat Scroungers now have their own unique dialogue when interacted with, rather than simply using Human dialogue.
+
+* Deadbeat Bruisers now use both sprite variants of the NPC Deadbeat Axe.
+
 * The Outpost/Ark features several NPC related additions and tweaks:
   * Several unused NPCs meant to show up in the outpost have been enabled.
   * The key trader will now also accept Solarium Stars in exchange for keys.
