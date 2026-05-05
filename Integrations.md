@@ -13,7 +13,7 @@ The following mods have native support from Project Redemption:
 * Support for the new intro missions added by the following mods (You should be able to find the Damaged Handgun in these, as it made contextual sense for them):
   * [**Origins of Species**](https://community.playstarbound.com/resources/origins-of-species.5922/)
   * [**Racial Intros**](https://steamcommunity.com/sharedfiles/filedetails/?id=1455563291)
-  * [**Ashspeakers' The House of Peace (prev. EP's Shadow Expansion)**](https://steamcommunity.com/workshop/filedetails/?id=1886733005)
+  * [**Ashspeakers' The House of Peace**](https://steamcommunity.com/workshop/filedetails/?id=1886733005)
   * [**Whobound**](https://steamcommunity.com/workshop/filedetails/?id=953528708) (Gallifreyan intro only)
 * And lastly support for the following mod's planets (so that USCM Remnant Bunkers can show up on them):
   * [**Extended Story**](https://steamcommunity.com/sharedfiles/filedetails/?id=899795176) (all planets but Forgotten, Halloween, and Supervoid)
