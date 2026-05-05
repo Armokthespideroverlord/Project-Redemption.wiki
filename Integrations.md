@@ -38,7 +38,7 @@ The following mods have built-in integration with Project Redemption:
 * [**Armor Augments Reborn**](https://steamcommunity.com/sharedfiles/filedetails/?id=3275844545) - Most armor sets should be supported by this mod.
 * [**Detailed Ship Descriptions**](https://steamcommunity.com/sharedfiles/filedetails/?id=2548423095) - USCM Remnant Ships supported.
 * [**Redone Ship Encounters**](https://steamcommunity.com/sharedfiles/filedetails/?id=1974816168) - USCM Remnant Ships supported.
-* [**Novakid Codices**](https://steamcommunity.com/sharedfiles/filedetails/?id=1824175379) - Supports Novakid codices.
+* [**Novakid Codices**](https://steamcommunity.com/sharedfiles/filedetails/?id=1824175379) - Supports applicable Novakid codex entries.
 * [**Modded Legendary Tooltips**](https://steamcommunity.com/sharedfiles/filedetails/?id=3314133513) - Support for all unique weapons.
 * [**Universal Wardrobe**](https://steamcommunity.com/sharedfiles/filedetails/?id=3492414889) - Adds more outfit variety to USCM Remnant Marines.
 * [**Historical Armor and Clothes - NPC Distribution**](https://steamcommunity.com/sharedfiles/filedetails/?id=3544550780) - Adds more outfit variety to the Glitch Necromancers.
