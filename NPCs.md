@@ -22,6 +22,8 @@ Project Redemption introduces a variety of non playable characters to the game.
 
 * Crew members and wandering merchants have both been made immune to poison and lava.
 
+* Prison Bruisers can now sometimes wield folding chairs as weapons.
+
 * Deadbeat Scroungers now have their own unique dialogue when interacted with, rather than simply using Human dialogue.
 
 * Deadbeat Bruisers now use both sprite variants of the NPC Deadbeat Axe.
