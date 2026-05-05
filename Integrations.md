@@ -71,6 +71,6 @@ The following mods serve as patches between Project Redemption and other mods or
   * [**Understaffed Peacekeepers**](https://steamcommunity.com/sharedfiles/filedetails/?id=3133450581) (**by Lemon Drops**)
   * [**Patch Remnants: Protector's Wand**](https://steamcommunity.com/sharedfiles/filedetails/?id=3695434160) (**made in collaboration with Prodigy**)
 
-# Localization:
+# Localization
 * **English (default)**
 * [**Simplified Chinese**](https://steamcommunity.com/sharedfiles/filedetails/?id=3181365605)
