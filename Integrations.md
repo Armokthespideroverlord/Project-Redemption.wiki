@@ -40,7 +40,7 @@ The following mods have built-in integration with Project Redemption:
 * [**Redone Ship Encounters**](https://steamcommunity.com/sharedfiles/filedetails/?id=1974816168) - USCM Remnant Ships supported.
 * [**Novakid Codices**](https://steamcommunity.com/sharedfiles/filedetails/?id=1824175379) - Supports applicable Novakid codex entries.
 * [**Modded Legendary Tooltips**](https://steamcommunity.com/sharedfiles/filedetails/?id=3314133513) - Support for all unique weapons.
-* [**Universal Wardrobe**](https://steamcommunity.com/sharedfiles/filedetails/?id=3492414889) - Adds more outfit variety to USCM Remnant Marines.
+* [**Universal Wardrobe**](https://steamcommunity.com/sharedfiles/filedetails/?id=3492414889) - Adds more outfit variety to USCM Remnant Marines, Rebel Radicals, and on-duty Peacekeepers.
 * [**Historical Armor and Clothes - NPC Distribution**](https://steamcommunity.com/sharedfiles/filedetails/?id=3544550780) - Adds more outfit variety to the Glitch Necromancers.
 * [**Mining Tool Consolidation (Starburst + Betabound + Redemption)**](https://steamcommunity.com/sharedfiles/filedetails/?id=3653367811) - Disables mining tool recipes from Project Redemption in favor of Starburst's.
 * [**Protectorate Codex Tab - Many Tabs Addon**](https://steamcommunity.com/sharedfiles/filedetails/?id=3670175090) - Supports applicable codices from both Project Redemption itself and its addons.
