@@ -58,6 +58,7 @@ While found under the other codices tab by default, if [Novakid Codices](https:/
 | <img width="14" height="14" alt="paladin" src="https://github.com/user-attachments/assets/6b9b7ec8-6b09-4801-853e-53283bdbedba" /> **The Paladin Initiative*** | Protectorate Base space encounter | 
 | <img width="16" height="16" alt="r-penguinhistory" src="https://github.com/user-attachments/assets/d311caf9-b7e6-4def-872c-b139ed503624" /> **The March of the Penguins** | Penguin Ship & Arctic Penguin Microdungeons |
 | <img width="16" height="16" alt="r-peacekeepercover" src="https://github.com/user-attachments/assets/6ad0762c-d1ae-4dfd-bb0e-cdad78132c58" /> **Peacekeeper Rule Book** | Peacekeeper Store |
+
 *This codex entry gets moved to the Protectorate codex tab when using the [Protectorate Codex Tab - Many Tabs Addon](https://steamcommunity.com/sharedfiles/filedetails/?id=3670175090)
 
 Certain addons to Project Redemption add their own bonus codices.
