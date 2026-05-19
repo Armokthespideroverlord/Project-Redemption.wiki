@@ -5,7 +5,7 @@ First off before I list everyone else, I just want to give huge thanks to Chuckl
 Coding support, the blood and guts of this mod:
 * Silver Sokolova for lua assistance and some patch files.
 * Mighty Annihilator for the code behind the protector's armor techs.
-* 0x00FF00 for the protector's sphere code.
+* Minewithhim for the protector's sphere code.
 * Vanake14 and FelmastProMcLane for space police code.
 * Aegonian for some quest scripting code.
 * Gay Monster Aunt for the base code for the power dash.
