@@ -17,7 +17,7 @@
   * <img width="10" height="11" alt="fixedprotectorspistolicon" src="https://github.com/user-attachments/assets/e2724623-5843-4d62-b501-aa29036b975a" /> Weapons
   * <img width="12" height="7" alt="mechrepairgun" src="https://github.com/user-attachments/assets/249848c5-a22f-488e-b0ec-fe68153430bc" /> Tools
 * Crafting
-  * Crafting Stations
+  * <img width="16" height="16" alt="r-platingcrucibleicon" src="https://github.com/user-attachments/assets/b2f1154a-5989-47bb-a0b7-d1c0d49f28ca" /> Crafting Stations
   * <img width="16" height="16" alt="r-imperviumplate" src="https://github.com/user-attachments/assets/700bbb9e-0f85-44f2-98fa-f83edf507a8f" /> Materials
 * Collectables
   * <img width="14" height="14" alt="paladin" src="https://github.com/user-attachments/assets/a6edb654-2d08-4ee8-b8cc-ea62dfd46b67" /> [Codices](https://github.com/Armokthespideroverlord/Project-Redemption/wiki/Codices)
