@@ -17,7 +17,7 @@ Spriting support, the face of the mod:
 * Jackal Chan for some of the early sprites in this mod, including the Protector's set.
 * Anomnom for the mod thumbnail and ancient mask sprite.
 * Some Moe You Don't Know for the Prismatic equipment, Platinum armor, Sunborn set and Heavy Peacekeeper set sprites.
-* Inkwarrior for the Deadbeat Skull fossil sprites and assistance with some of the Widefire mech arm's sprites.
+* Inkwarrior for the Deadbeat Skull fossil and Prime Sphere sprites and assistance with some of the Widefire mech arm's sprites.
 
 Misc:
 * Stardust, both for being a good friend and fellow canon fan, also behind various lore concepts in this mod and some of its codex entries.
