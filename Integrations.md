@@ -69,6 +69,7 @@ The following mods serve as patches between Project Redemption and other mods or
   * [**Zerotap Redemption Edition**](https://steamcommunity.com/sharedfiles/filedetails/?id=2010696770)
   * [**Understaffed Peacekeepers**](https://steamcommunity.com/sharedfiles/filedetails/?id=3133450581) (**by Lemon Drops**)
   * [**Patch Remnants: Protector's Wand**](https://steamcommunity.com/sharedfiles/filedetails/?id=3695434160) (**made in collaboration with Prodigy**)
+  * [**Mech Recharging Tool Recipe Nerf**](https://steamcommunity.com/sharedfiles/filedetails/?id=3737282706) (**by Diam0voi**)
 
 # Localization
 * **English (default)**
