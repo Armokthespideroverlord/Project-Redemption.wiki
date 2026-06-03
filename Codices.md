@@ -12,13 +12,13 @@ Project Redemption introduces multiple new codex entries that can be found throu
 ### <img width="27" height="24" alt="tab_avian" src="https://github.com/user-attachments/assets/38f5590e-de92-4e3a-8374-b63871d3c42d" /> Avian
 | Name | Found in |
 | ------------- | ------------- |
-| <img width="16" height="16" alt="aviancover6" src="https://github.com/user-attachments/assets/1cbfad29-a9bc-414c-ab47-d153e04ec0c8" /> **The Old Gods** | Avian Grounded Village & Avian Airship |
+| <img width="16" height="16" alt="aviancover6" src="https://github.com/user-attachments/assets/1cbfad29-a9bc-414c-ab47-d153e04ec0c8" /> **Forgotten Faiths** | Avian Grounded Village & Avian Airship |
 
 ### <img width="27" height="24" alt="tab_floran" src="https://github.com/user-attachments/assets/ae8d7093-cd0e-4e80-8169-45df0994db49" /> Floran
 | Name | Found in |
 | ------------- | ------------- |
-| <img width="16" height="16" alt="r-agaran" src="https://github.com/user-attachments/assets/b6e528b8-5c29-4468-b288-61f0d285d2b5" /> **The Agaran** | <img width="38" height="42" alt="Agaran_Icon" src="https://github.com/user-attachments/assets/f2e11efd-8cfe-4867-840b-f4dd1cf4ba12" /> Agaran Merchants* |
-| <img width="16" height="16" alt="florancover5" src="https://github.com/user-attachments/assets/e682169f-0a79-4400-869c-f8b31b4d5a2e" /> **The Great Hunt** | Floran Treetop Village & Floran Hut Village |
+| <img width="16" height="16" alt="r-agaran" src="https://github.com/user-attachments/assets/b6e528b8-5c29-4468-b288-61f0d285d2b5" /> **Regarding The Agaran** | <img width="38" height="42" alt="Agaran_Icon" src="https://github.com/user-attachments/assets/f2e11efd-8cfe-4867-840b-f4dd1cf4ba12" /> Agaran Merchants* |
+| <img width="16" height="16" alt="florancover5" src="https://github.com/user-attachments/assets/e682169f-0a79-4400-869c-f8b31b4d5a2e" /> **Our Darkest Hour** | Floran Treetop Village & Floran Hut Village |
 
 
 *Only on tier 1 planets/encounters
@@ -56,7 +56,7 @@ While found under the other codices tab by default, if [Novakid Codices](https:/
 | Name | Found in |
 | ------------- | ------------- |
 | <img width="14" height="14" alt="paladin" src="https://github.com/user-attachments/assets/6b9b7ec8-6b09-4801-853e-53283bdbedba" /> **The Paladin Initiative*** | Protectorate Base space encounter | 
-| <img width="16" height="16" alt="r-penguinhistory" src="https://github.com/user-attachments/assets/d311caf9-b7e6-4def-872c-b139ed503624" /> **The March of the Penguins** | Penguin Ship & Arctic Penguin Microdungeons |
+| <img width="16" height="16" alt="r-penguinhistory" src="https://github.com/user-attachments/assets/d311caf9-b7e6-4def-872c-b139ed503624" /> **March of the Penguins** | Penguin Ship & Arctic Penguin Microdungeons |
 | <img width="16" height="16" alt="r-peacekeepercover" src="https://github.com/user-attachments/assets/6ad0762c-d1ae-4dfd-bb0e-cdad78132c58" /> **Peacekeeper Rule Book** | Peacekeeper Store |
 
 *Moves to the Protectorate codex tab when using the [Protectorate Codex Tab - Many Tabs Addon](https://steamcommunity.com/sharedfiles/filedetails/?id=3670175090)
@@ -78,7 +78,7 @@ Certain addons to Project Redemption add their own bonus codices.
 ### Codex Tweaks
 * The various fan made codex entries within the Grand Pagoda Library mission have been assigned to their appropriate racial tabs.
 * Never Invite a Novakid to Tea has been disabled from generating in both Novakid villages and the Grand Pagoda Library mission.
-* Reflavors the bookstore mod's Starbound Chronicle codices to be from the satirical Boltbulb instead in order to reconcile them with canon lore.
+* Reflavors the bookstore mod's Starbound Chronicle codices to be from the satirical Boltbulb instead in order to reconcile them with canon lore without having to actually change their contents.
 * Certain vanilla codices now provide (5) clue points towards their respective racial clue hunt.
 <details> 
   <summary> Click here to see which vanilla codices now provide clue points </summary>
