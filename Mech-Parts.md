@@ -1,4 +1,4 @@
-Project Redemption currently only includes a single new mech arm and a mech horn.
+Project Redemption currently only includes two new mech parts.
 
 ### ![tabicon_mecharm](https://github.com/user-attachments/assets/df953c79-660f-4d95-8d1a-4a482b659325) Arms
 | Body piece | Power | Energy usage |
