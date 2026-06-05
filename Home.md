@@ -7,7 +7,7 @@
 
 ## Navigation
 ### Exploration
-* [Structures](https://github.com/Armokthespideroverlord/Project-Redemption/wiki/Structures)
+* [Dungeons](https://github.com/Armokthespideroverlord/Project-Redemption/wiki/Dungeons)
 * [Monsters](https://github.com/Armokthespideroverlord/Project-Redemption/wiki/Monsters)
 * [NPCs](https://github.com/Armokthespideroverlord/Project-Redemption/wiki/NPCs)
 
