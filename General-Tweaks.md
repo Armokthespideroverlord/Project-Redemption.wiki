@@ -23,7 +23,7 @@ Project Redemption includes a variety of small tweaks to the game's content, non
 * Both the Blue and Gold of the Protector's Mech Body are added to the available mech colors.
 * The Solus Katana Mech arm has been buffed to deal more damage. 
 
-## Loot Tweaks
+### Loot Tweaks
 * Most unused weapons and cosmetic items can now be found as loot across the galaxy.
 * The "A Challenger Approaches" quest now provides the unused Bruiser's Broadsword as a reward.
 
