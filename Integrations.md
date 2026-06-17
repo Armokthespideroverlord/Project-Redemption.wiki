@@ -51,7 +51,7 @@ The following mods serve as patches between Project Redemption and other mods or
 * Integrations:
   * [**FU-Redemption Integration Patch**](https://steamcommunity.com/sharedfiles/filedetails/?id=2185949973)
   * [**Starforge: Project Redemption Integration Addon**](https://steamcommunity.com/sharedfiles/filedetails/?id=2581675840)
-  * [**Anom's Outpost Overhaul - Project Redemption Patch**](https://steamcommunity.com/sharedfiles/filedetails/?id=2672213160)
+  * [**Anom's Outpost Overhaul - Project Redemption Patch**](https://steamcommunity.com/sharedfiles/filedetails/?id=2672213160) (by AnomNom)
   * [**NostOs - Project Redemption Addon**](https://steamcommunity.com/sharedfiles/filedetails/?id=2742737324)
   * [**K'Rakoth Mod: Project Redemption Patch**](https://steamcommunity.com/sharedfiles/filedetails/?id=2821879793) (**made in collaboration with Angry Turret**)
   * ~~[**Chaos Weapons + Project Redemption Integration Patch**](https://steamcommunity.com/sharedfiles/filedetails/?id=2908137656) (**made in collaboration with Prodigy**)~~ **DEPRECIATED**
