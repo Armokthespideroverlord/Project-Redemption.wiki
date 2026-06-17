@@ -24,7 +24,7 @@ Project Redemption introduces a variety of non playable characters to the game.
 
 * Prison Bruisers can now sometimes wield folding chairs as weapons.
 
-* Deadbeat Scroungers now have their own unique dialogue when interacted with, rather than simply using Human dialogue.
+* Deadbeat Scroungers now have their own unique dialogue when interacted with, rather than reusing Human dialogue.
 
 * Deadbeat Bruisers now use both sprite variants of the NPC Deadbeat Axe.
 
