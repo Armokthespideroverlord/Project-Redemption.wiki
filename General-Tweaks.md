@@ -27,8 +27,12 @@ Project Redemption includes a variety of small tweaks to the game's content, non
 * Most unused weapons and cosmetic items can now be found as loot across the galaxy.
 * The "A Challenger Approaches" quest now provides the unused Bruiser's Broadsword as a reward.
 
-### Balance Tweaks
+### Object Tweaks
 * Treasured Trophies now has lore dialogue it'll randomly mention.
+* The Ark now uses its unused teleportation bookmark icon instead of reusing the Outpost's.
+* The Ark gateway now properly displays the Ruin as its teleportation destination rather than being unnecessarily mysterious about it. 
+
+### Balance Tweaks
 * Perfectly Generic Items now require Solarium Stars to obtain at Treasured Trophies.
 * The Adaptable Crossbow now requires Durasteel to obtain.
 * The Lazercaster is now only obtainable at the final tier of Peacekeeper Store.
