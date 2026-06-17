@@ -32,7 +32,7 @@ The following mods have native support from Project Redemption:
   * [**ItA - Tidewater & Mountainous Biomes Reborn**](https://steamcommunity.com/sharedfiles/filedetails/?id=3597792801) (Mountainous planets)
   * [**Starbound Side Stories Reborn**](https://steamcommunity.com/sharedfiles/filedetails/?id=3597807809) (Desert, Savannah, Jungle, Alien, Midnight, Volcanic, and Scorched planet variants)
   * [**LostBound**](https://steamcommunity.com/sharedfiles/filedetails/?id=3440851272) (Frost City planets)
-  * [**Ringed Planets Mod - Vanilla Planets**](https://steamcommunity.com/sharedfiles/filedetails/?id=3738111977) (All planets sans oceanic ones and moons)
+  * [**Ringed Planets Mod - Vanilla Planets**](https://steamcommunity.com/sharedfiles/filedetails/?id=3738111977) (Desert, Savannah, Jungle, Alien, Midnight, Volcanic, and Scorched planet variants)
 
 # Support from other mods
 The following mods have built-in integration with Project Redemption:
