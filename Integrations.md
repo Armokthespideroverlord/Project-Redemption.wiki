@@ -54,7 +54,7 @@ The following mods serve as patches between Project Redemption and other mods or
   * [**Anom's Outpost Overhaul - Project Redemption Patch**](https://steamcommunity.com/sharedfiles/filedetails/?id=2672213160) (by AnomNom)
   * [**NostOs - Project Redemption Addon**](https://steamcommunity.com/sharedfiles/filedetails/?id=2742737324)
   * [**K'Rakoth Mod: Project Redemption Patch**](https://steamcommunity.com/sharedfiles/filedetails/?id=2821879793) (**made in collaboration with Angry Turret**)
-  * ~~[**Chaos Weapons + Project Redemption Integration Patch**](https://steamcommunity.com/sharedfiles/filedetails/?id=2908137656) (**made in collaboration with Prodigy**)~~ **DEPRECIATED**
+  * **DEPRECIATED** ~~[**Chaos Weapons + Project Redemption Integration Patch**](https://steamcommunity.com/sharedfiles/filedetails/?id=2908137656) (**made in collaboration with Prodigy**)~~
   * [**DigitalCraftingRedemption**](https://steamcommunity.com/sharedfiles/filedetails/?id=2920302042) (**by thelich**)
   * [**Maple32 + Project Redemption Joint Operation**](https://steamcommunity.com/sharedfiles/filedetails/?id=3023394578) (**made in collaboration with Lemon Drops**)
   * [**More Bars! (Project Redemption Compatibility Patch)**](https://steamcommunity.com/sharedfiles/filedetails/?id=2920302042) (**by Noche**)
