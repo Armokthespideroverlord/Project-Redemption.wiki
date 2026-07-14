@@ -33,6 +33,7 @@ The following mods have native support from Project Redemption:
   * [**Starbound Side Stories Reborn**](https://steamcommunity.com/sharedfiles/filedetails/?id=3597807809) (Desert, Savannah, Jungle, Alien, Midnight, Volcanic, and Scorched planet variants)
   * [**LostBound**](https://steamcommunity.com/sharedfiles/filedetails/?id=3440851272) (Frost City planets)
   * [**Ringed Planets Mod - Vanilla Planets**](https://steamcommunity.com/sharedfiles/filedetails/?id=3738111977) (Desert, Savannah, Jungle, Alien, Midnight, Volcanic, and Scorched planet variants)
+  * [**Chaos Planets**](https://steamcommunity.com/sharedfiles/filedetails/?id=3764062305)
 
 # Support from other mods
 The following mods have built-in integration with Project Redemption:
