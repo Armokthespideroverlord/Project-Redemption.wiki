@@ -15,7 +15,7 @@ The following mods have native support from Project Redemption:
   * [**Racial Intros**](https://steamcommunity.com/sharedfiles/filedetails/?id=1455563291)
   * [**Ashspeakers' The House of Peace**](https://steamcommunity.com/workshop/filedetails/?id=1886733005)
   * [**Whobound**](https://steamcommunity.com/workshop/filedetails/?id=953528708) (Gallifreyan intro only)
-* And lastly support for the following mod's planets (so that USCM Remnant Bunkers can show up on them):
+* And lastly support for the following mod's planets (so that USCM Remnant Bunkers, and occasionally certain microdungeons from PR, can show up on them):
   * [**Extended Story**](https://steamcommunity.com/sharedfiles/filedetails/?id=899795176) (all planets but Forgotten, Halloween, and Supervoid)
   * [**Banshee's Universe Expansion (New stars with 19 New Biomes With Planets Tiers 7-10)**](https://steamcommunity.com/sharedfiles/filedetails/?id=2032258885) (all but Impervious and its ocean type planets)
   * [**Hallowed Planets: LEGACY**](https://steamcommunity.com/sharedfiles/filedetails/?id=1973038872) (Not on Hallowed Oceans)
