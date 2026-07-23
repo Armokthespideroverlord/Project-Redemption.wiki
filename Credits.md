@@ -25,6 +25,7 @@ Misc:
 * CaptainRustbolt21, for some minor editorial work on some of this mod's codices.
 * Skulgan, for the Novakid dialogue the Lost and Found npc now uses.
 * Lemon Drops, for the Heavy Triplod and various bugfixes.
+* [DoctorShaggy](https://community.playstarbound.com/members/doctorshaggy.105659/), [Reyavan](https://community.playstarbound.com/members/reyavan.326183/), [M_Sipher](https://community.playstarbound.com/members/m_sipher.429131/), [SpiderDave](https://community.playstarbound.com/members/spiderdave.42951/), and [The Squid](https://community.playstarbound.com/members/the-squid.398600/) for their runner up entries to the [Take a Look, It's in a Book](https://playstarbound.com/quest-complete-have-a-look-its-in-a-book/) contest.
 
 And finally, you, the Player, the User, the Protector, whatever title you choose to name yourself with. Thank you for using this mod, it may not be much, but it represents at least a good deal of work. I hope that you enjoy it as much as I enjoy the game it's made to give back to :)
 
