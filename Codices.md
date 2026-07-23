@@ -6,19 +6,23 @@ Project Redemption introduces multiple new codex entries that can be found throu
 | ------------- | ------------- |
 | <img width="16" height="16" alt="apexcover4" src="https://github.com/user-attachments/assets/a7800f7d-cad0-4122-b8b1-47d405588417" /> **BADS Advisory** |  Apex City Apartments* & Apex Miniknog Base |
 | <img width="16" height="16" alt="minidef" src="https://github.com/user-attachments/assets/fbf1845e-7557-4877-907a-dac9f3241751" /> **The Ministry of Defense** | Apex Rebel Camp |
+| <img width="16" height="16" alt="apexcover6" src="https://github.com/user-attachments/assets/5f560f5e-d26a-4522-a855-c85e85a07e7a" /> **Apex Expeditioner's Audio Log** | Apex Miniknog Base |
+| <img width="16" height="16" alt="apexcover4" src="https://github.com/user-attachments/assets/a7800f7d-cad0-4122-b8b1-47d405588417" /> **An Intercepted Transmission** | Apex Rebel Camp |
 
 *Codex loot enabled by the [Starbound Patch Project](https://steamcommunity.com/sharedfiles/filedetails/?id=1543219534)
 
 ### <img width="27" height="24" alt="tab_avian" src="https://github.com/user-attachments/assets/38f5590e-de92-4e3a-8374-b63871d3c42d" /> Avian
 | Name | Found in |
 | ------------- | ------------- |
-| <img width="16" height="16" alt="aviancover6" src="https://github.com/user-attachments/assets/1cbfad29-a9bc-414c-ab47-d153e04ec0c8" /> **Forgotten Faiths** | Avian Grounded Village & Avian Airship |
+| <img width="16" height="16" alt="aviancover4" src="https://github.com/user-attachments/assets/4746b9e9-bfa9-4e3a-8618-ed504e76e380" /> **Forgotten Faiths** | Avian Grounded Village & Avian Airship |
+| <img width="16" height="16" alt="aviancover6" src="https://github.com/user-attachments/assets/1cbfad29-a9bc-414c-ab47-d153e04ec0c8" /> **The Beast of Seven Toes** | Avian Native Village |
 
 ### <img width="27" height="24" alt="tab_floran" src="https://github.com/user-attachments/assets/ae8d7093-cd0e-4e80-8169-45df0994db49" /> Floran
 | Name | Found in |
 | ------------- | ------------- |
 | <img width="16" height="16" alt="r-agaran" src="https://github.com/user-attachments/assets/b6e528b8-5c29-4468-b288-61f0d285d2b5" /> **Regarding The Agaran** | <img width="38" height="42" alt="Agaran_Icon" src="https://github.com/user-attachments/assets/f2e11efd-8cfe-4867-840b-f4dd1cf4ba12" /> Agaran Merchants* |
 | <img width="16" height="16" alt="florancover5" src="https://github.com/user-attachments/assets/e682169f-0a79-4400-869c-f8b31b4d5a2e" /> **Our Darkest Hour** | Floran Treetop Village & Floran Hut Village |
+| <img width="16" height="16" alt="florancover2" src="https://github.com/user-attachments/assets/0d17eb6f-9e12-428f-a545-c73a69e73459" /> **Floran Creation Lesson** | Floran Treetop Village & Floran Hut Village |
 
 
 *Only on tier 1 planets/encounters
@@ -35,6 +39,7 @@ Project Redemption introduces multiple new codex entries that can be found throu
 | <img width="14" height="14" alt="camoclip" src="https://github.com/user-attachments/assets/66c83267-40a9-420c-86e3-0ed000a11e4a" /> **USCM Transmission** | USCM Remnant Bunker |
 | <img width="16" height="16" alt="unioncodex" src="https://github.com/user-attachments/assets/ee8287df-db26-4190-a5ce-a79ed3c3462e" /> **The Terrene Electorate** | Human Campsite |
 | <img width="16" height="16" alt="cultistbroadcast" src="https://github.com/user-attachments/assets/62e1398f-3691-443b-8090-8434a4d6aa11" /> **Occasus Broadcast** | Cultist Ship |
+| <img width="16" height="16" alt="humancover2" src="https://github.com/user-attachments/assets/19369e18-279b-4c1c-8b8f-542b1df3f623" /> **The Tale of Bustow Gurrilla** | Human Campsite |
 | <img width="16" height="16" alt="newspaper" src="https://github.com/user-attachments/assets/0dde7f8d-fd64-41fc-b512-bdf61f87c286" /> **Earth Obliterated!** | <img width="24" height="24" alt="icon" src="https://github.com/user-attachments/assets/7de26e6c-2c2f-4428-a6b6-52c2794837ff" /> Newspaper Stand* |
 
 *Enabled through the [Bookstore](https://steamcommunity.com/sharedfiles/filedetails/?id=1108897518) mod
