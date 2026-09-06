@@ -34,7 +34,7 @@ The following mods have native support from Project Redemption:
   * [**LostBound**](https://steamcommunity.com/sharedfiles/filedetails/?id=3440851272) (Frost City planets)
   * [**Ringed Planets Mod - Vanilla Planets**](https://steamcommunity.com/sharedfiles/filedetails/?id=3738111977) (Desert, Savannah, Jungle, Alien, Midnight, Volcanic, and Scorched planet variants)
   * [**Chaos Planets**](https://steamcommunity.com/sharedfiles/filedetails/?id=3764062305)
-  * [**REUPLOAD][BETA]Elemental Correstialism v0.7.6**](https://steamcommunity.com/sharedfiles/filedetails/?id=3796172743) (All gaseous planet types) 
+  * [**[REUPLOAD][BETA]Elemental Correstialism v0.7.6**](https://steamcommunity.com/sharedfiles/filedetails/?id=3796172743) (All gaseous planet types) 
 
 # Support from other mods
 The following mods have built-in integration with Project Redemption:
