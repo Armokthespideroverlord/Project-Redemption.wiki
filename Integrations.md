@@ -77,3 +77,4 @@ The following mods serve as patches between Project Redemption and other mods or
 # Localization
 * **English (default)**
 * [**Simplified Chinese**](https://steamcommunity.com/sharedfiles/filedetails/?id=3181365605)
+* [**Russian**](https://steamcommunity.com/sharedfiles/filedetails/?id=3797079613)
