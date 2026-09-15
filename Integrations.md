@@ -2,9 +2,9 @@ Project Redemption has built-in patches supporting many mods, as to avoid creati
 
 # Built-In Support
 The following mods have native support from Project Redemption:
-* [**More Planet Info**](https://steamcommunity.com/workshop/filedetails/?id=1117007107) - USCM Remnant Bunker support.
+* [**More Planet Info**](https://steamcommunity.com/workshop/filedetails/?id=1117007107) - USCM Remnant Bunker has a proper icon and description.
 * [**Planet Search**](https://steamcommunity.com/sharedfiles/filedetails/?id=3269792617) - the USCM Remnant Bunker is able to be searched for under its proper name and has its own icon.
-* [**Book of Spirits**](https://steamcommunity.com/workshop/filedetails/?id=3060280131) - most NPCs and Monsters in Project Redemption supported.
+* [**Book of Spirits**](https://steamcommunity.com/workshop/filedetails/?id=3060280131) - most NPCs and Monsters in Project Redemption support this mod.
 * [**Extra Elithian Events**](https://steamcommunity.com/sharedfiles/filedetails/?id=3508201411) - adds the Heavy Triplod to the Drop Pod event's rare monsters pool.
 * [**Plushbound+**](https://steamcommunity.com/sharedfiles/filedetails/?id=3542289833) - Impervium ore sample added to ore sample popball's pool.
 * [**Bookstore**](https://steamcommunity.com/sharedfiles/filedetails/?id=1108897518) and [**Codex - A bookstore addon**](https://steamcommunity.com/sharedfiles/filedetails/?id=1109790315) - All codices within Project Redemption are implemented into both the bookstore and newsstand, also enables a new codex entry and postcard item for the newsstand.
