@@ -18,6 +18,8 @@ Project Redemption introduces a variety of non playable characters to the game.
 
 * Villager and Wandering Merchant type NPCs have a chance to call in Peacekeepers, either their regular or heavy variants, to defend them if under attack, including from the player.
 
+* Shadows will call in Shadow Guards to defend themselves when attacked, whether by the player or by hostile monsters/NPCs.
+
 * The Human found camping at the entrance of the Mines now hints that the Broken Broadsword and Damaged Handgun can be repaired.
 
 * Crew members and wandering merchants have both been made immune to poison and lava.
