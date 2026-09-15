@@ -18,7 +18,7 @@ Project Redemption introduces a variety of new structures to the game.
 | <img width="16" height="15" alt="npcship" src="https://github.com/user-attachments/assets/71e3c34e-20dc-42ce-8381-4702fcd7da44" /> **USCM Remnant Freighter** | <img width="16" height="15" alt="npcship" src="https://github.com/user-attachments/assets/71e3c34e-20dc-42ce-8381-4702fcd7da44" /> Hostile NPC Ship | <img width="25" height="24" alt="humanmale" src="https://github.com/user-attachments/assets/d601d098-8a77-4dd6-ad67-c6e9a2210fd0" /> Human | r-USCMship | 
 | <img width="11" height="7" alt="Planet_Unknown" src="https://github.com/user-attachments/assets/1e558ad0-2c24-40f8-b671-ade2d3d489af" /> **Protectorate Base*** | <img width="16" height="16" alt="anomaly" src="https://github.com/user-attachments/assets/ea699456-d583-4a09-9677-85a451354fc4" /> Space Encounter | None | protectoratebase |
 
-*Vanilla encounter, moved from Anomalies pool
+*Vanilla encounter, moved from vanilla's Anomalies pool
 
 # Miscellaneous
 * The Erchius Mining Facility now includes a Letheia sign at its entrance.
