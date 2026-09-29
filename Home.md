@@ -13,7 +13,7 @@
 
 ### Items
 * Equipment
-  * <img width="16" height="16" alt="icons" src="https://github.com/user-attachments/assets/b52d547d-eb9d-4206-ad7b-5d2a52821e15" /> Armor
+  * <img width="16" height="16" alt="icons" src="https://github.com/user-attachments/assets/b52d547d-eb9d-4206-ad7b-5d2a52821e15" /> [Armor](https://github.com/Armokthespideroverlord/Project-Redemption/wiki/Armor)
   * <img width="10" height="11" alt="fixedprotectorspistolicon" src="https://github.com/user-attachments/assets/e2724623-5843-4d62-b501-aa29036b975a" /> Weapons
   * <img width="12" height="7" alt="mechrepairgun" src="https://github.com/user-attachments/assets/249848c5-a22f-488e-b0ec-fe68153430bc" /> Tools
   * <img width="16" height="16" alt="r-mecharmwidefire" src="https://github.com/user-attachments/assets/75098322-debb-4877-abd9-a64fd3dffd78" /> [Mech Parts](https://github.com/Armokthespideroverlord/Project-Redemption/wiki/Mech-Parts)
