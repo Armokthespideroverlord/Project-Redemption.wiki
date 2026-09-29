@@ -37,5 +37,5 @@ Project Redemption includes a variety of small tweaks to the game's content, non
 * Perfectly Generic Items now require Solarium Stars to obtain at Treasured Trophies.
 * The Adaptable Crossbow now requires Durasteel to obtain.
 * The Lazercaster is now only obtainable at the final tier of Peacekeeper Store.
-* Beakeasy's Barkeeper will only offer the Dreadwing quest after the Floran Mission has been beaten.
+* Beakeasy's Barkeeper will only offer the Dreadwing quest after the Floran Mission has been completed.
 
