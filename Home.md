@@ -23,7 +23,7 @@
 * Collectables
   * <img width="14" height="14" alt="paladin" src="https://github.com/user-attachments/assets/a6edb654-2d08-4ee8-b8cc-ea62dfd46b67" /> [Codices](https://github.com/Armokthespideroverlord/Project-Redemption/wiki/Codices)
   * <img width="16" height="16" alt="deadbeatskullicon" src="https://github.com/user-attachments/assets/4c57c5ee-70c3-424a-81f2-ae868d2dac8c" /> [Fossils](https://github.com/Armokthespideroverlord/Project-Redemption/wiki/Fossils)
-* <img width="16" height="16" alt="r_rocketboots" src="https://github.com/user-attachments/assets/1c6d2781-4489-4f12-aec4-8ad8edf67073" /> Techs
+* <img width="16" height="16" alt="r_rocketboots" src="https://github.com/user-attachments/assets/1c6d2781-4489-4f12-aec4-8ad8edf67073" /> [Techs](https://github.com/Armokthespideroverlord/Project-Redemption/wiki/Techs)
 
 ### Miscellaneous
 * [General Tweaks](https://github.com/Armokthespideroverlord/Project-Redemption/wiki/General-Tweaks)
