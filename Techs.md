@@ -16,7 +16,7 @@ Project Redemption introduces two new sets of tech abilities to the player. The 
 | Tech Name | Function | Controls | Energy | Prerequisites |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | <img width="16" height="16" alt="r-primejump" src="https://github.com/user-attachments/assets/2e67d6c7-4c79-48c8-b092-e71180571395" /> Prime Jump | Enables the player to perform three Rocket Jumps, including off of walls. | WASD and Jump | None | Outpost Quest, Tech Cards (24) |
-| <img width="16" height="16" alt="r_rocketboots" src="https://github.com/user-attachments/assets/d037b1dc-3de8-46ac-a49e-f93cec647e7e" /> Rocket Boots | Enables upwards flight while the jump button is held. | Jump while airborne | 50 per second | <img width="16" height="16" alt="icons (2)" src="https://github.com/user-attachments/assets/e691f617-8040-4a07-8ef4-cdc087f216cb" /> Protector's Greaves |
+| <img width="16" height="16" alt="r_rocketboots" src="https://github.com/user-attachments/assets/d037b1dc-3de8-46ac-a49e-f93cec647e7e" /> Rocket Thrusters | Enables upwards flight while the jump button is held. | Jump while airborne | 50 per second | <img width="16" height="16" alt="icons (2)" src="https://github.com/user-attachments/assets/e691f617-8040-4a07-8ef4-cdc087f216cb" /> Protector's Greaves |
 
 
 
