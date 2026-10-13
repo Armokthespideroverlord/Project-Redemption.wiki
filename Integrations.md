@@ -48,6 +48,7 @@ The following mods have built-in integration with Project Redemption:
 * [**Historical Armor and Clothes - NPC Distribution**](https://steamcommunity.com/sharedfiles/filedetails/?id=3544550780) - Adds more outfit variety to the Glitch Necromancers.
 * [**Mining Tool Consolidation (Starburst + Betabound + Redemption)**](https://steamcommunity.com/sharedfiles/filedetails/?id=3653367811) - Disables mining tool recipes from Project Redemption in favor of Starburst's.
 * [**Protectorate Codex Tab - Many Tabs Addon**](https://steamcommunity.com/sharedfiles/filedetails/?id=3670175090) - Supports applicable codices from both Project Redemption itself and its addons.
+* [**Platinum Resprite (Betabound + MORE)**]](https://steamcommunity.com/sharedfiles/filedetails/?id=3818416470) - Technically supports Project Redemption via recoloring all vanilla instances of Platinum.
 
 # Integration/Addon patches
 The following mods serve as patches between Project Redemption and other mods or simply standalone patches to tweak things within Project Redemption itself:
