@@ -1,4 +1,4 @@
-Project Redemption introduces two new sets of tech abilities to the player.
+Project Redemption introduces two new sets of tech abilities to the player. The Prime Sphere, Prime Sprintdash, and Prime Jump require the completion of the Technical Support quest to unlock. The Protector's Sphere, Power Dash, and Rocket Thrusters are automatically equipped onto the player when wearing the appropriate piece of the Protector's Armor set.
 
 ### Head Techs
 | Tech Name | Function | Controls | Energy | Prerequisites |
