@@ -68,6 +68,7 @@ The following mods serve as patches between Project Redemption and other mods or
   * [**Vex's Unfinished Collection of Tools, Weapons, and Other Things**](https://steamcommunity.com/sharedfiles/filedetails/?id=2121440880) (**by NoctisTheBogWitch**)
   * [**Noctis's Platinum 1 Ore = 2 Bars Standalone**](https://steamcommunity.com/sharedfiles/filedetails/?id=3281851339) (**by NoctisTheBogWitch**)
   * [**BurstDemptFall Unified Impervium**](https://steamcommunity.com/sharedfiles/filedetails/?id=3717627598) (**by A-Vladimir**)
+  * [**Project Redemption - Not Costumes Integration**](https://steamcommunity.com/sharedfiles/filedetails/?id=3820336954)
 * Addons:
   * [**Default Ruin Tier**](https://steamcommunity.com/sharedfiles/filedetails/?id=2233390583)
   * [**Zerotap Redemption Edition**](https://steamcommunity.com/sharedfiles/filedetails/?id=2010696770)
