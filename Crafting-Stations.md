@@ -7,4 +7,4 @@ Project Redemption currently introduces a single new crafting station and enable
 <img width="16" height="16" alt="heartforgeicon" src="https://github.com/user-attachments/assets/7a282e2e-08e8-49a8-9f47-debb98825a63" /> A disabled vanilla crafting station that allows one to craft a likewise unobtainable vanilla cosmetic set, tier 4 bow weapon, and food item. Now all obtainable!
 
 ### Misc Tweaks
- * Vanilla's Foraging Table now offers a couple unused tutorial farming quests upon being picked up.
+ * Vanilla's Foraging Table now offers a couple unused tutorial farming quests upon being picked up/crafted.
